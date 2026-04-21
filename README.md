@@ -1,50 +1,38 @@
-# Welcome to your Expo app 👋
+# Perto de Você
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Aplicativo mobile desenvolvido para conectar moradores a serviços locais do seu bairro, como padarias, costureiras, lojas e outros prestadores próximos.
 
-## Get started
+A proposta do app é simples: facilitar o acesso a serviços da comunidade de forma rápida, organizada e acessível.
 
-1. Install dependencies
+# Tecnologias utilizadas
 
-   ```bash
-   npm install
-   ```
+- Front-end
+- React Native
+- Back-end
+- Node.js
+- Express
+- Banco de dados
+- MongoDB
 
-2. Start the app
+# Funcionalidades
 
-   ```bash
-   npx expo start
-   ```
+- Listagem de serviços por bairro
+- Exibição de informações básicas (nome, categoria, contato, descrição)
+- Visualização de detalhes completos do serviço
+- Navegação simples entre telas
 
-In the output, you'll find options to open the app in a
+# Objetivo do projeto
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+Este projeto foi desenvolvido com o objetivo de:
+- Praticar desenvolvimento mobile com React Native
+- Consolidar conhecimentos em back-end com Node.js e Express
+- Trabalhar com integração entre front-end e API
+- Simular um cenário real de aplicação voltada para a comunidade
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+### Melhorias futuras
+- Filtro por categoria
+- Cadastro de novos serviços
+- Sistema de avaliação
+- Interface mais refinada
 
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+### Status do projeto: Em desenvolvimento
